@@ -1,0 +1,19 @@
+# Android / Gradle outputs
+.gradle/
+.gradle-user/
+**/build/
+local.properties
+*.apk
+*.aab
+*.iml
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Local IDE state can contain device and machine-specific paths
+.idea/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
