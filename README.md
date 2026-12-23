@@ -4,6 +4,11 @@
 
 [English README](README.en.md)
 
+## 下载
+
+到 [Releases](https://github.com/chongxian534/FolderTransfer/releases) 下载 APK 安装。
+不想装现成包的，见下面「构建」自己编译。
+
 ## 功能
 
 - 选择来源和目标文件夹，读取来源文件夹当前层级的文件。
